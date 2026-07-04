@@ -1,16 +1,26 @@
-## Hi there 👋
+# Heyy! Im Kaunain 🗣️🗣️🗣️
+20 YO Electronics and Computer Sci undergrad from Mumbai, India 🇮🇳
+I'm passionate about building practical AI systems using Machine Learning, Computer Vision, Robotics, and Embedded Systems.
 
-<!--
-**kaunain3/kaunain3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Currently working on 💼: 
+- LLM and RAG applications
+- Open CV projects
+- Raspberry Pi and ESP based hardware projects
+- FAST API backend development
 
-Here are some ideas to get you started:
+# Tech Stack 😎
+- Python
+- C/C++
+- JavaScript
+- TensorFlow
+- Pytorch
+- SciKit Learn
+- FastAPI
+- Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Connect with me!! ಄಄
+linkedin : https://www.linkedin.com/in/kaunain-shaikh-84678926b/
+portfolio : https://kaunain3.github.io/personal/
+email : kaunain1work@gmail.com
+ig : kaunain.shk 
+
