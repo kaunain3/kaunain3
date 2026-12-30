@@ -1,5 +1,5 @@
 # Heyy! Im Kaunain 🗣️🗣️🗣️
-20 YO Electronics and Computer Sci undergrad from Mumbai, India 🇮🇳
+21 YO Electronics and Computer Sci undergrad from Mumbai, India 🇮🇳
 I'm passionate about building practical AI systems using Machine Learning, Computer Vision, Robotics, and Embedded Systems.
 
 # Currently working on 💼: 
